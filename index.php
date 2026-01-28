@@ -1,3 +1,3 @@
-</div>
-</body>
-</html>
+<?php
+header('Location: patients/list.php');
+?>
